@@ -1,0 +1,15 @@
+# LLM coding
+httpx>=0.27
+
+# Numerical / stats
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+
+# Text-similarity test (multilingual sentence embeddings)
+sentence-transformers>=2.2
+torch>=2.0
+
+# Thesis PDF compile
+markdown>=3.5
+weasyprint>=60
